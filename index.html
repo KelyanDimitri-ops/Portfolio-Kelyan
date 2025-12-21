@@ -1,0 +1,627 @@
+ <!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kelyan Bernard Dimitri Cheuffa Tanke | Portfolio</title>
+    
+    <!-- Bootstrap CSS (CDN) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+    
+    <!-- Notre CSS personnalisé -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm fixed-top">
+            <div class="container">
+                
+                <!-- Logo / Nom -->
+                <a class="navbar-brand" href="#accueil">
+                    <img src="logo.png" alt="Logo Kelyan Dimitri" id="logo" class="navbar-logo">
+                </a>
+                
+                <!-- Bouton hamburger (mobile) -->
+                <button class="navbar-toggler" type="button" id="btn-menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                
+                <!-- Menu de navigation -->
+                <div class="collapse navbar-collapse" id="menu-nav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#accueil">Accueil</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#competences">Compétences</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#projets">Projets</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#formation">Formation</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#experience">Expérience</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contact">Contact</a>
+                        </li>
+                    </ul>
+                    
+                    <!-- Bouton Mode Jour/Nuit -->
+                    <button class="btn btn-outline-secondary ms-3" id="btn-theme">
+                        <i class="bi bi-moon-fill"></i>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        
+        <!-- ====== SECTION ACCUEIL / HERO ====== -->
+        <section id="accueil" class="hero">
+            <div class="hero-container">
+                
+                <!-- Colonne gauche : Photo de profil -->
+                <div class="hero-left">
+                    <div class="hero-avatar">
+                        <img src="profile.png" alt="Photo de kelyan dimitri" class="photo-profil">
+                    </div>
+                </div>
+
+                <!-- Colonne droite : Texte -->
+                <div class="hero-right">
+                    <span class="hero-greeting">Bonjour, je suis</span>
+                    <h1 class="hero-name">Kelyan Bernard Dimitri Cheuffa Tanke</h1>
+                    <p class="hero-title">Étudiant en Bachelor Informatique (DEV WEB & IA)</p>
+
+                    <p class="hero-subtitle">
+                        Recherche de Stage en <strong>Développement / Data / Cloud</strong> (mars 2026)
+                    </p>
+
+                    <p class="hero-location">
+                        <i class="bi bi-geo-alt-fill"></i>
+                        <span>Paris (75017), Île-de-France</span>
+                    </p>
+
+                    <blockquote class="hero-quote">
+                        "Étudiant passionné par le développement et la data, prêt à relever de vrais défis techniques."
+                    </blockquote>
+
+                    <div class="hero-buttons">
+                        <a href="CV kelyan.pdf" target="_blank" class="btn btn-primary" download>
+                            <i class="bi bi-download"></i> Télécharger CV
+                        </a>
+                        <a href="#contact" class="btn btn-outline-secondary">
+                            <i class="bi bi-envelope"></i> Me contacter
+                        </a>
+                    </div>
+
+                    <div class="hero-social">
+                        <a href="https://github.com/KelyanDimitri-ops" target="_blank" class="btn btn-dark btn-sm">
+                            <i class="bi bi-github"></i> GitHub
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- ====== SECTION COMPÉTENCES ====== -->
+        <section id="competences" class="section-grise py-5">
+            <div class="container">
+                <h2 class="text-center mb-5">Compétences</h2>
+                
+                <div class="row">
+                    
+                    <!-- Langages de programmation -->
+                    <div class="col-md-6 col-lg-3 mb-4">
+                        <div class="card h-100">
+                            <div class="card-body">
+                                <h5 class="card-title">
+                                    <i class="bi bi-code-slash text-primary"></i> Langages
+                                </h5>
+                                <ul class="list-unstyled">
+                                    <li>Python</li>
+                                    <li>Java</li>
+                                    <li>SQL</li>
+                                    <li>HTML / CSS / JavaScript</li>
+                                    <li>C</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Outils -->
+                    <div class="col-md-6 col-lg-3 mb-4">
+                        <div class="card h-100">
+                            <div class="card-body">
+                                <h5 class="card-title">
+                                    <i class="bi bi-tools text-primary"></i> Outils
+                                </h5>
+                                <ul class="list-unstyled">
+                                    <li>Git / GitHub</li>
+                                    <li>VS Code</li>
+                                    <li>Codeblocks</li>
+                                    <li>EditiX</li>
+                                    <li>Gemini</li>
+                                    <li>VirtualBox</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Concepts -->
+                    <div class="col-md-6 col-lg-3 mb-4">
+                        <div class="card h-100">
+                            <div class="card-body">
+                                <h5 class="card-title">
+                                    <i class="bi bi-lightbulb text-primary"></i> Concepts
+                                </h5>
+                                <ul class="list-unstyled">
+                                    <li>Programmation orientée objet</li>
+                                    <li>Structures de données</li>
+                                    <li>Algorithmes</li>
+                                    <li>Modèle relationnel</li>
+                                    <li>MySQL / SQLite</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Soft Skills -->
+                    <div class="col-md-6 col-lg-3 mb-4">
+                        <div class="card h-100">
+                            <div class="card-body">
+                                <h5 class="card-title">
+                                    <i class="bi bi-people text-primary"></i> Soft Skills
+                                </h5>
+                                <ul class="list-unstyled">
+                                    <li>Analyse de données</li>
+                                    <li>Travail en équipe</li>
+                                    <li>Gestion de projet</li>
+                                    <li>Communication</li>
+                                    <li>Adaptabilité</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Langues et centres d'intérêt -->
+                <div class="row mt-4">
+                    <div class="col-md-6 mb-4">
+                        <div class="card">
+                            <div class="card-body">
+                                <h5 class="card-title">
+                                    <i class="bi bi-translate text-primary"></i> Langues
+                                </h5>
+                                <p><strong>Français :</strong> Langue maternelle</p>
+                                <p><strong>Anglais :</strong> Niveau intermédiaire (lecture et communication technique)</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-md-6 mb-4">
+                        <div class="card">
+                            <div class="card-body">
+                                <h5 class="card-title">
+                                    <i class="bi bi-heart text-primary"></i> Centres d'intérêt
+                                </h5>
+                                <p>Self-learning, Musculation, Projets tech personnels, Football, Lecture</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ====== SECTION PROJETS ====== -->
+        <section id="projets" class="py-5">
+            <div class="container">
+                <h2 class="text-center mb-5">Projets</h2>
+                
+                <div class="row">
+                    
+                    <!-- Projet 1 : Gestion Congés -->
+                    <div class="col-md-6 col-lg-4 mb-4">
+                        <div class="card h-100 projet-card" data-bs-toggle="modal" data-bs-target="#modal-projet1">
+                            <img src="support.png" alt="" class="projet-bg-img">
+                            <div class="card-body">
+                                <h5 class="card-title">
+                                    <i class="bi bi-people-fill text-primary"></i> Gestion des congés 
+                                </h5>
+                                <p class="card-text">
+                                    Application java de gestions de congés (React + Flask)
+                                </p>
+                                <span class="badge bg-secondary me-1">React</span>
+                                <span class="badge bg-secondary me-1">Flask</span>
+                                <span class="badge bg-secondary">java</span>
+                            </div>
+                            <div class="card-footer bg-white text-center">
+                                <small class="text-muted"><i class="bi bi-hand-index"></i> Cliquez pour plus de détails</small>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Projet 2 : Fleur Shop -->
+                    <div class="col-md-6 col-lg-4 mb-4">
+                        <div class="card h-100 projet-card" data-bs-toggle="modal" data-bs-target="#modal-projet2">
+                            <img src="tree.jpg" alt="" class="projet-bg-img">
+                            <div class="card-body">
+                                <h5 class="card-title">
+                                    <i class="bi bi-tree text-primary"></i> Boutique de fleurs
+                                </h5>
+                                <p class="card-text">
+                                    Site de vente en ligne de fleurs avec système de recommandation.
+                                </p>
+                                <span class="badge bg-secondary me-1">HTML</span>
+                                <span class="badge bg-secondary me-1">PHP</span>
+                                <span class="badge bg-secondary">CSS</span>
+                            </div>
+                            <div class="card-footer bg-white text-center">
+                                <small class="text-muted"><i class="bi bi-hand-index"></i> Cliquez pour plus de détails</small>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Projet 3 :     Mots meles -->
+                    <div class="col-md-6 col-lg-4 mb-4">
+                        <div class="card h-100 projet-card" data-bs-toggle="modal" data-bs-target="#modal-projet3">
+                            <img src="banking.png.png" alt="" class="projet-bg-img">
+                            <div class="card-body">
+                                <h5 class="card-title">
+                                    <i class="bi bi-bank text-primary"></i> Mots mêlés
+                                </h5>
+                                <p class="card-text">
+                                    Simple application de mots mêlés en C avec interface terminale.
+                                </p>
+                                <span class="badge bg-secondary me-1">C</span>
+                                <span class="badge bg-secondary me-1">C++</span>
+                            </div>
+                            <div class="card-footer bg-white text-center">
+                                <small class="text-muted"><i class="bi bi-hand-index"></i> Cliquez pour plus de détails</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- ====== MODALS PROJETS ====== -->
+        
+        <!-- Modal Projet 1 : Gestion Congés -->
+        <div class="modal fade" id="modal-projet1" tabindex="-1">
+            <div class="modal-dialog modal-lg">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title"><i class="bi bi-people-fill text-primary"></i> Gestion Congés</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                    </div>
+                    <div class="modal-body">
+                        <p><strong>Description :</strong></p>
+                        <p>Application java de gestion de congés, avec ajout d'employés, validation ou rejet de demandes via une interface manager moderne et responsive.</p>
+                        
+                        <p><strong>Technologies utilisées :</strong></p>
+                        <ul>
+                            <li>Frontend : JavaFX</li>
+                            <li>Backend : Java, XML, FXML, Maven</li>
+                            <li>Base de données : MySQL</li>
+                        </ul>
+                        
+                        <p><strong>Date :</strong> 2025</p>
+                    </div>
+                    <div class="modal-footer">
+                        <a href="https://github.com/AdolphFaye/Gestion_Conges/tree/master" target="_blank" class="btn btn-dark">
+                            <i class="bi bi-github"></i> Voir sur GitHub
+                        </a>
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fermer</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Modal Projet 2 : Fleur Shop -->
+        <div class="modal fade" id="modal-projet2" tabindex="-1">
+            <div class="modal-dialog modal-lg">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title"><i class="bi bi-tree text-primary"></i> Site de vente de fleurs</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                    </div>
+                    <div class="modal-body">
+                        <p><strong>Description :</strong></p>
+                        <p>Projet académique de creation d'un modèle de site de vente de Fleurs en ligne.</p>
+                        
+                        <p><strong>Technologies utilisées :</strong></p>
+                        <ul>
+                            <li>HTML</li>
+                            <li>PHP</li>
+                            <li>MySQL</li>
+                        </ul>
+                        
+                        <p><strong>Date :</strong> 2025 - Projet académique</p>
+                    </div>
+                    <div class="modal-footer">
+                        <a href="https://github.com/Youma-Drame/Fleur-shop" target="_blank" class="btn btn-dark">
+                            <i class="bi bi-github"></i> Voir sur GitHub
+                        </a>
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fermer</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Modal Projet 3 : Mots melés -->
+        <div class="modal fade" id="modal-projet3" tabindex="-1">
+            <div class="modal-dialog modal-lg">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title"><i class="bi bi-bank text-primary"></i> Jeu de mots meles</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                    </div>
+                    <div class="modal-body">
+                        <p><strong>Description :</strong></p>
+                        <p>Application développée en C, permettant à l'utilisateur de profiter d'une expérience détente durant une partie de jeu de mots meles.</p>
+                        
+                        <p><strong>Technologies utilisées :</strong></p>
+                        <ul>
+                            <li>C</li>
+                            <li>C++</li>
+                            <li>Code::Blocks</li>
+                        </ul>
+                        
+                        <p><strong>Date :</strong> 2025 </p>
+                    </div>
+                    <div class="modal-footer">
+                        <a href="https://github.com/KelyanDimitri-ops/Jeux-de-mots" target="_blank" class="btn btn-dark">
+                            <i class="bi bi-github"></i> Voir sur GitHub
+                        </a>
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fermer</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ====== SECTION FORMATION ====== -->
+        <section id="formation" class="section-grise py-5">
+            <div class="container">
+                <h2 class="text-center mb-5">Formation</h2>
+                
+                <div class="row">
+                    
+                    <!-- Bachelor 2  -->
+                    <div class="col-lg-4 mb-4">
+                        <div class="card h-100">
+                            <div class="card-body">
+                                <h5 class="card-title text-primary">Bachelor 2 Informatique -  Developpement Web, IA,
+Cyber-Sécurité et Gestions Réseaux</h5>
+                                <p class="text-muted">
+                                    <i class="bi bi-calendar"></i> Sept. 2025 - en cours
+                                </p>
+                                <p class="text-muted">
+                                    <i class="bi bi-geo-alt"></i> Ecole Centrale d'Electronique, Paris
+                                </p>
+                                <p class="card-text">
+                                    Développement d'Applications Nouvelles Technologies. 
+                                    Algorithmique, POO, Systèmes Réseaux, Bases de données, Web, IA.
+                                </p>
+                                <p class="fst-italic">Alternance prévue en L3.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Bachelor 1 -->
+                    <div class="col-lg-4 mb-4">
+                        <div class="card h-100">
+                            <div class="card-body">
+                                <h5 class="card-title text-primary">Bachelor 1 - , Développement Web, IA,
+Cybersécurité et Gestions Réseaux</h5>
+                                <p class="text-muted">
+                                    <i class="bi bi-calendar"></i> Mars. 2025 - Juillet 2025
+                                </p>
+                                <p class="text-muted">
+                                    <i class="bi bi-geo-alt"></i> Ecole Centrale d'Electronique, Paris
+                                </p>
+                                <p class="card-text">
+                                    Science des données, mathématiques, programmation en C.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Ingé -->
+                    <div class="col-lg-4 mb-4">
+                        <div class="card h-100">
+                            <div class="card-body">
+                                <h5 class="card-title text-primary">Cycle d'ingenieurie 1 & 2</h5>
+                                <p class="text-muted">
+                                    <i class="bi bi-calendar"></i> Sept. 2024 - Mars 2024
+                                </p>
+                                <p class="text-muted">
+                                    <i class="bi bi-geo-alt"></i> Institut Universitaire Siantou, Yaoundé, Cameroun
+                                </p>
+                                <p class="card-text">
+                                    Formation d'ingénieurie centrée sur les mathématiques, les sciences physique, la chimie et l'algorithmique
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ====== SECTION EXPÉRIENCE ====== -->
+        <section id="experience" class="py-5">
+            <div class="container">
+                <h2 class="text-center mb-5">Expériences professionnelles</h2>
+                
+                <div class="row">
+                    
+                    <!-- Vendeur en rayon -->
+                    <div class="col-md-6 mb-4">
+                        <div class="card h-100">
+                            <div class="card-body">
+                                <h5 class="card-title text-primary">Vendeur en rayon</h5>
+                                <p class="text-muted">
+                                    <i class="bi bi-calendar"></i> Juin 2023- Fevrier 2024
+                                </p>
+                                <p class="text-muted">
+                                    <i class="bi bi-building"></i> Rufilona Shopping
+                                </p>
+                                <p class="card-text">
+                                    Gestion des stocks, réassort, mise en rayon, accueil client, caisse. 
+                                    Développement des compétences en service client, gestion du temps et travail en équipe.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Repetiteur -->
+                    <div class="col-md-6 mb-4">
+                        <div class="card h-100">
+                            <div class="card-body">
+                                <h5 class="card-title text-primary">Professeur de Soutien</h5>
+                                <p class="text-muted">
+                                    <i class="bi bi-calendar"></i> Mars 2024 - Janvier 2025
+                                </p>
+                                <p class="text-muted">
+                                    <i class="bi bi-building"></i> Rey's Repetitions
+                                </p>
+                                <p class="card-text">
+                                    Soutien scolaire en mathématiques et physique pour des élèves de lycée.
+                                    Amélioration des compétences en communication, pédagogie et adaptation aux besoins individuels des élèves.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Contact -->
+        <section id="contact" class="section-grise py-5">
+            <div class="container">
+                <h2 class="text-center mb-5">Contact</h2>
+                
+                <div class="row">
+                    
+                    <!-- Colonne gauche : Informations -->
+                    <div class="col-md-5 mb-4">
+                        <h5>Mes coordonnées</h5>
+                        
+                        <div class="contact-info">
+                            <div class="contact-item">
+                                <i class="bi bi-envelope-fill"></i>
+                                <a href="mailto:fokobelmond@gmail.com">kelyandimitritanke@gmail.com</a>
+                            </div>
+                            <div class="contact-item">
+                                <i class="bi bi-telephone-fill"></i>
+                                <a href="tel:+33775846398">07 58 20 96 57</a>
+                            </div>
+                            <div class="contact-item">
+                                <i class="bi bi-geo-alt-fill"></i>
+                                <span>Paris (75017)</span>
+                            </div>
+                        </div>
+                        
+                        <!-- Réseaux sociaux -->
+                        <h5 class="mt-4">Réseaux sociaux</h5>
+                        <div class="mt-2">
+                            <a href="https://github.com/KelyanDimitri-ops" target="_blank" class="btn btn-dark btn-sm me-2">
+                                <i class="bi bi-github"></i> GitHub
+                            </a>
+                            <a href="https://www.linkedin.com/in/kelyan-bernard-dimitri-cheuffa-tanke-29203b366/" target="_blank" class="btn btn-linkedin btn-sm">
+                                <i class="bi bi-linkedin"></i> LinkedIn
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <!-- Colonne droite : Formulaire -->
+                    <div class="col-md-7">
+                        <h5>Envoyez-moi un message</h5>
+                        
+                        <form id="kelyanform" class="mt-3" action="https://formspree.io/f/xaqwjgjj" target="_blank" method="POST">
+                            <div class="mb-3">
+                                <label for="nom" class="form-label">Nom *</label>
+                                <input type="text" class="form-control" name="nom" id="nom" required placeholder="Votre nom">
+                            </div>
+                            
+                            <div class="mb-3">
+                                <label for="email" class="form-label">Email *</label>
+                                <input type="email" class="form-control" name="email" id="email" required placeholder="votre@email.com">
+                            </div>
+                            
+                            <div class="mb-3">
+                                <label for="message" class="form-label">Message *</label>
+                                <textarea class="form-control" name="message" id="message" rows="4" required minlength="20" placeholder="Votre message..."></textarea>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary">
+                                <i class="bi bi-send"></i> Envoyer
+                            </button>
+                        </form>
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+
+        
+    </main>
+
+    <!-- FOOTER - Pied de page -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row">
+                
+                <!-- Copyright -->
+                <div class="col-md-4 text-center text-md-start mb-3 mb-md-0">
+                    <p class="mb-0">&copy; 2025 Kelyan Bernard Dimitri Cheuffa Tanke</p>
+                    <small>Tous droits réservés.</small>
+                </div>
+                
+                <!-- Navigation rapide -->
+                <div class="col-md-4 text-center mb-3 mb-md-0">
+                    <a href="#accueil" class="text-white me-2">Accueil</a>
+                    <a href="#competences" class="text-white me-2">Compétences</a>
+                    <a href="#projets" class="text-white me-2">Projets</a>
+                    <a href="#formation" class="text-white me-2">Formation</a>
+                    <a href="#experience" class="text-white me-2">Expérience</a>
+                    <a href="#contact" class="text-white">Contact</a>
+                </div>
+                
+                <!-- Réseaux sociaux -->
+                <div class="col-md-4 text-center text-md-end">
+                    <a href="https://github.com/KelyanDimitri-ops" target="_blank" class="text-white me-3">
+                        <i class="bi bi-github fs-5"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/kelyan-bernard-dimitri-cheuffa-tanke-29203b366/" target="_blank" class="text-white me-3">
+                        <i class="bi bi-linkedin fs-5"></i>
+                    </a>
+                    <a href="mailto:kelyandimitritanke@gmail.com" class="text-white">
+                        <i class="bi bi-envelope fs-5"></i>
+                    </a>
+                </div>
+                
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS (CDN) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Notre JavaScript -->
+    <script src="script.js"></script>
+    
+</body>
+</html>
+
