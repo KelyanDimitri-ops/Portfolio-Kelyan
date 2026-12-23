@@ -1,9 +1,10 @@
- <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Kelyan Bernard Dimitri Cheuffa Tanke | Portfolio</title>
+    <meta name="description" content="Portfolio de Kelyan Cheuffa Tanke, étudiant en Bachelor 3 Informatique spécialisation IA à Paris. Projets en IA, C et TypeScript.">
     
     <!-- Bootstrap CSS (CDN) -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
@@ -27,7 +28,7 @@
                 </a>
                 
                 <!-- Bouton hamburger (mobile) -->
-                <button class="navbar-toggler" type="button" id="btn-menu">
+                <button class="navbar-toggler" type="button" id="btn-menu" aria-label="Ouvrir le menu">
                     <span class="navbar-toggler-icon"></span>
                 </button>
                 
@@ -55,7 +56,7 @@
                     </ul>
                     
                     <!-- Bouton Mode Jour/Nuit -->
-                    <button class="btn btn-outline-secondary ms-3" id="btn-theme">
+                    <button class="btn btn-outline-secondary ms-3" id="btn-theme" aria-label="Changer de thème">
                         <i class="bi bi-moon-fill"></i>
                     </button>
                 </div>
@@ -72,7 +73,7 @@
                 <!-- Colonne gauche : Photo de profil -->
                 <div class="hero-left">
                     <div class="hero-avatar">
-                        <img src="images/profile.png" alt="Photo de kelyan dimitri" class="photo-profil">
+                        <img src="images/profile.png" alt="Photo de Kelyan Dimitri" class="photo-profil">
                     </div>
                 </div>
 
@@ -80,10 +81,10 @@
                 <div class="hero-right">
                     <span class="hero-greeting">Bonjour, je suis</span>
                     <h1 class="hero-name">Kelyan Bernard Dimitri Cheuffa Tanke</h1>
-                    <p class="hero-title">Étudiant en Bachelor Informatique (DEV WEB & IA)</p>
+                    <p class="hero-title">Étudiant en Bachelor 3 Informatique, spécialisation IA</p>
 
                     <p class="hero-subtitle">
-                        Recherche de Stage en <strong>Développement / Data / Cloud</strong> (mars 2026)
+                        Recherche de stage en <strong>développement IA de 4 à 6 mois</strong> (à partir de février ou mars 2027)
                     </p>
 
                     <p class="hero-location">
@@ -92,11 +93,11 @@
                     </p>
 
                     <blockquote class="hero-quote">
-                        "Étudiant passionné par le développement et la data, prêt à relever de vrais défis techniques."
+                        "Passionné de développement et de data, prêt à relever de vrais défis techniques."
                     </blockquote>
 
                     <div class="hero-buttons">
-                        <a href="docs/CV kelyan.pdf" target="_blank" class="btn btn-primary" download>
+                        <a href="docs/CV_Kelyan_Dimitri.pdf" target="_blank" class="btn btn-primary" download>
                             <i class="bi bi-download"></i> Télécharger CV
                         </a>
                         <a href="#contact" class="btn btn-outline-secondary">
@@ -113,85 +114,6 @@
 
             </div>
         </section>
-
-
-        <!-- ====== SECTION COMPÉTENCES ====== -->
-        <section id="competences" class="section-grise py-5">
-            <div class="container">
-                <h2 class="text-center mb-5">Compétences</h2>
-                
-                <div class="row">
-                    
-                    <!-- Langages de programmation -->
-                    <div class="col-md-6 col-lg-3 mb-4">
-                        <div class="card h-100">
-                            <div class="card-body">
-                                <h5 class="card-title">
-                                    <i class="bi bi-code-slash text-primary"></i> Langages
-                                </h5>
-                                <ul class="list-unstyled">
-                                    <li>Python</li>
-                                    <li>Java</li>
-                                    <li>SQL</li>
-                                    <li>HTML / CSS / JavaScript</li>
-                                    <li>C</li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <!-- Outils -->
-                    <div class="col-md-6 col-lg-3 mb-4">
-                        <div class="card h-100">
-                            <div class="card-body">
-                                <h5 class="card-title">
-                                    <i class="bi bi-tools text-primary"></i> Outils
-                                </h5>
-                                <ul class="list-unstyled">
-                                    <li>Git / GitHub</li>
-                                    <li>VS Code</li>
-                                    <li>Codeblocks</li>
-                                    <li>EditiX</li>
-                                    <li>Gemini</li>
-                                    <li>VirtualBox</li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <!-- Concepts -->
-                    <div class="col-md-6 col-lg-3 mb-4">
-                        <div class="card h-100">
-                            <div class="card-body">
-                                <h5 class="card-title">
-                                    <i class="bi bi-lightbulb text-primary"></i> Concepts
-                                </h5>
-                                <ul class="list-unstyled">
-                                    <li>Programmation orientée objet</li>
-                                    <li>Structures de données</li>
-                                    <li>Algorithmes</li>
-                                    <li>Modèle relationnel</li>
-                                    <li>MySQL / SQLite</li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <!-- Soft Skills -->
-                    <div class="col-md-6 col-lg-3 mb-4">
-                        <div class="card h-100">
-                            <div class="card-body">
-                                <h5 class="card-title">
-                                    <i class="bi bi-people text-primary"></i> Soft Skills
-                                </h5>
-                                <ul class="list-unstyled">
-                                    <li>Analyse de données</li>
-                                    <li>Travail en équipe</li>
-                                    <li>Gestion de projet</li>
-                                    <li>Communication</li>
-                                    <li>Adaptabilité</li>
-                                </ul>
-                            </div>
                         </div>
                     </div>
                 </div>
@@ -231,61 +153,79 @@
                 
                 <div class="row">
                     
-                    <!-- Projet 1 : Gestion Congés -->
-                    <div class="col-md-6 col-lg-4 mb-4">
-                        <div class="card h-100 projet-card" data-bs-toggle="modal" data-bs-target="#modal-projet1">
-                            <img src="images/support.png" alt="" class="projet-bg-img">
+                    <!-- Projet 4 : Mini-GPT -->
+                    <div class="col-md-6 mb-4">
+                        <div class="card h-100 projet-card" data-bs-toggle="modal" data-bs-target="#modal-projet4">
+                            <img src="images/mini-gpt.png" alt="" class="projet-bg-img">
                             <div class="card-body">
                                 <h5 class="card-title">
-                                    <i class="bi bi-people-fill text-primary"></i> Gestion des congés 
+                                    <i class="bi bi-cpu text-primary"></i> Mini-GPT
                                 </h5>
                                 <p class="card-text">
-                                    Application java de gestions de congés (React + Flask)
+                                    Petit modèle de langage de 9,81 millions de paramètres, entraîné sur des pièces de Molière.
                                 </p>
-                                <span class="badge bg-secondary me-1">React</span>
-                                <span class="badge bg-secondary me-1">Flask</span>
-                                <span class="badge bg-secondary">java</span>
+                                <span class="badge bg-secondary me-1">Python</span>
+                                <span class="badge bg-secondary me-1">PyTorch</span>
+                                <span class="badge bg-secondary">IA</span>
                             </div>
                             <div class="card-footer bg-white text-center">
                                 <small class="text-muted"><i class="bi bi-hand-index"></i> Cliquez pour plus de détails</small>
                             </div>
                         </div>
                     </div>
-                    
-                    <!-- Projet 2 : Fleur Shop -->
-                    <div class="col-md-6 col-lg-4 mb-4">
-                        <div class="card h-100 projet-card" data-bs-toggle="modal" data-bs-target="#modal-projet2">
-                            <img src="images/tree.jpg" alt="" class="projet-bg-img">
+
+                    <!-- Projet 5 : NearCrisis -->
+                    <div class="col-md-6 mb-4">
+                        <div class="card h-100 projet-card" data-bs-toggle="modal" data-bs-target="#modal-projet5">
                             <div class="card-body">
                                 <h5 class="card-title">
-                                    <i class="bi bi-tree text-primary"></i> Boutique de fleurs
+                                    <i class="bi bi-heart-pulse text-primary"></i> NearCrisis
                                 </h5>
                                 <p class="card-text">
-                                    Site de vente en ligne de fleurs avec système de recommandation.
+                                    Future application mobile pour repérer les premiers signes de burn-out avec deux questions par jour.
                                 </p>
-                                <span class="badge bg-secondary me-1">HTML</span>
-                                <span class="badge bg-secondary me-1">PHP</span>
-                                <span class="badge bg-secondary">CSS</span>
+                                <span class="badge bg-secondary me-1">En cours</span>
+                                <span class="badge bg-secondary">TypeScript</span>
                             </div>
                             <div class="card-footer bg-white text-center">
                                 <small class="text-muted"><i class="bi bi-hand-index"></i> Cliquez pour plus de détails</small>
                             </div>
                         </div>
                     </div>
-                    
-                    <!-- Projet 3 :     Mots meles -->
-                    <div class="col-md-6 col-lg-4 mb-4">
+
+                    <!-- Projet 3 : Mots mêlés -->
+                    <div class="col-md-6 mb-4">
                         <div class="card h-100 projet-card" data-bs-toggle="modal" data-bs-target="#modal-projet3">
                             <img src="images/mots-meles.png" alt="" class="projet-bg-img">
                             <div class="card-body">
                                 <h5 class="card-title">
-                                    <i class="bi bi-bank text-primary"></i> Mots mêlés
+                                    <i class="bi bi-grid-3x3-gap-fill text-primary"></i> Mots mêlés
                                 </h5>
                                 <p class="card-text">
-                                    Simple application de mots mêlés en C avec interface sur le terminal.
+                                    Jeu de mots mêlés jouable dans le terminal, avec plusieurs thèmes et niveaux.
                                 </p>
-                                <span class="badge bg-secondary me-1">C</span>
-                                <span class="badge bg-secondary me-1">C++</span>
+                                <span class="badge bg-secondary">C</span>
+                            </div>
+                            <div class="card-footer bg-white text-center">
+                                <small class="text-muted"><i class="bi bi-hand-index"></i> Cliquez pour plus de détails</small>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Projet 1 : Gestion des congés -->
+                    <div class="col-md-6 mb-4">
+                        <div class="card h-100 projet-card" data-bs-toggle="modal" data-bs-target="#modal-projet1">
+                            <img src="images/conges.png" alt="" class="projet-bg-img">
+                            <div class="card-body">
+                                <h5 class="card-title">
+                                    <i class="bi bi-people-fill text-primary"></i> Gestion des congés
+                                </h5>
+                                <p class="card-text">
+                                    Application Java pour demander, valider ou refuser des congés.
+                                </p>
+                                <span class="badge bg-secondary me-1">Java</span>
+                                <span class="badge bg-secondary me-1">JavaFX</span>
+                                <span class="badge bg-secondary">MySQL</span>
                             </div>
                             <div class="card-footer bg-white text-center">
                                 <small class="text-muted"><i class="bi bi-hand-index"></i> Cliquez pour plus de détails</small>
@@ -295,32 +235,33 @@
                 </div>
             </div>
         </section>
+
+                <!-- ====== MODALS PROJETS ====== -->
         
-        <!-- ====== MODALS PROJETS ====== -->
-        
-        <!-- Modal Projet 1 : Gestion Congés -->
-        <div class="modal fade" id="modal-projet1" tabindex="-1">
+        <!-- Modal Projet 4 : Mini-GPT -->
+        <div class="modal fade" id="modal-projet4" tabindex="-1">
             <div class="modal-dialog modal-lg">
                 <div class="modal-content">
                     <div class="modal-header">
-                        <h5 class="modal-title"><i class="bi bi-people-fill text-primary"></i> Gestion Congés</h5>
+                        <h5 class="modal-title"><i class="bi bi-cpu text-primary"></i> Mini-GPT</h5>
                         <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
                     </div>
                     <div class="modal-body">
                         <p><strong>Description :</strong></p>
-                        <p>Application java de gestion de congés, avec ajout d'employés, validation ou rejet de demandes via une interface manager moderne et responsive.</p>
-                        
-                        <p><strong>Technologies utilisées :</strong></p>
+                        <p>Projet réalisé à l'ECE pour comprendre comment fonctionne un GPT, en construisant chaque étape : calcul des gradients, découpage du texte (tokenizer BPE), modèle Transformer, puis entraînement.</p>
+
+                        <p><strong>Ce que j'ai fait :</strong></p>
                         <ul>
-                            <li>Frontend : JavaFX</li>
-                            <li>Backend : Java, XML, FXML, Maven</li>
-                            <li>Base de données : MySQL</li>
+                            <li>Un modèle de 6 couches et 9,81 millions de paramètres, sous la limite imposée de 10 millions</li>
+                            <li>Un nettoyage des données qui a retiré près de 46 % de doublons du corpus</li>
+                            <li>Un score passé de 4,26 à 2,46 bits par octet pendant l'entraînement (plus c'est bas, mieux c'est)</li>
                         </ul>
-                        
-                        <p><strong>Date :</strong> 2025</p>
+
+                        <p><strong>Technologies utilisées :</strong> Python, PyTorch, Matplotlib</p>
+                        <p><strong>Date :</strong> octobre - novembre 2026</p>
                     </div>
                     <div class="modal-footer">
-                        <a href="https://github.com/AdolphFaye/Gestion_Conges/tree/master" target="_blank" class="btn btn-dark">
+                        <a href="https://github.com/KelyanDimitri-ops/mini-GPT" target="_blank" class="btn btn-dark">
                             <i class="bi bi-github"></i> Voir sur GitHub
                         </a>
                         <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fermer</button>
@@ -328,30 +269,32 @@
                 </div>
             </div>
         </div>
-        
-        <!-- Modal Projet 2 : Fleur Shop -->
-        <div class="modal fade" id="modal-projet2" tabindex="-1">
+
+        <!-- Modal Projet 5 : NearCrisis -->
+        <div class="modal fade" id="modal-projet5" tabindex="-1">
             <div class="modal-dialog modal-lg">
                 <div class="modal-content">
                     <div class="modal-header">
-                        <h5 class="modal-title"><i class="bi bi-tree text-primary"></i> Site de vente de fleurs</h5>
+                        <h5 class="modal-title"><i class="bi bi-heart-pulse text-primary"></i> NearCrisis</h5>
                         <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
                     </div>
                     <div class="modal-body">
                         <p><strong>Description :</strong></p>
-                        <p>Projet académique de creation d'un modèle de site de vente de Fleurs en ligne.</p>
-                        
-                        <p><strong>Technologies utilisées :</strong></p>
+                        <p>Projet personnel d'application mobile de bien-être. L'idée : répondre à deux questions par jour, obtenir un score chaque semaine et suivre son évolution chaque mois. L'application ne pose pas de diagnostic : elle conseille de consulter un professionnel quand c'est nécessaire.</p>
+
+                        <p><strong>Déjà fait :</strong></p>
                         <ul>
-                            <li>HTML</li>
-                            <li>PHP</li>
-                            <li>MySQL</li>
+                            <li>La méthode de calcul du score, basée sur un questionnaire scientifique (Copenhagen Burnout Inventory)</li>
+                            <li>Les 13 questions et les types de données en TypeScript, vérifiés par 6 tests</li>
                         </ul>
-                        
-                        <p><strong>Date :</strong> 2025 - Projet académique</p>
+
+                        <p><strong>Prochaines étapes :</strong> le calcul du score, l'API, puis l'application mobile</p>
+                        <p><strong>Technologies utilisées :</strong> TypeScript, Vitest</p>
+                        <p><strong>Prévues :</strong> React Native, Node.js, PostgreSQL</p>
+                        <p><strong>Date :</strong> depuis décembre 2026</p>
                     </div>
                     <div class="modal-footer">
-                        <a href="https://github.com/Youma-Drame/Fleur-shop" target="_blank" class="btn btn-dark">
+                        <a href="https://github.com/KelyanDimitri-ops/NearCrisis" target="_blank" class="btn btn-dark">
                             <i class="bi bi-github"></i> Voir sur GitHub
                         </a>
                         <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fermer</button>
@@ -359,27 +302,22 @@
                 </div>
             </div>
         </div>
-        
-        <!-- Modal Projet 3 : Mots melés -->
+
+        <!-- Modal Projet 3 : Mots mêlés -->
         <div class="modal fade" id="modal-projet3" tabindex="-1">
             <div class="modal-dialog modal-lg">
                 <div class="modal-content">
                     <div class="modal-header">
-                        <h5 class="modal-title"><i class="bi bi-bank text-primary"></i> Jeu de mots meles</h5>
+                        <h5 class="modal-title"><i class="bi bi-grid-3x3-gap-fill text-primary"></i> Mots mêlés</h5>
                         <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
                     </div>
                     <div class="modal-body">
                         <p><strong>Description :</strong></p>
-                        <p>Application développée en C, permettant à l'utilisateur de profiter d'une expérience détente durant une partie de jeu de mots meles.</p>
-                        
-                        <p><strong>Technologies utilisées :</strong></p>
-                        <ul>
-                            <li>C</li>
-                            <li>C++</li>
-                            <li>Code::Blocks</li>
-                        </ul>
-                        
-                        <p><strong>Date :</strong> 2025 </p>
+                        <p>Jeu développé en C dans lequel on cherche des mots cachés dans une grille de lettres. Le joueur choisit un thème et l'un des 6 niveaux, puis se déplace dans la grille au clavier. Les mots sont placés au hasard dans 8 directions.</p>
+
+                        <p><strong>Mon rôle :</strong> projet de groupe à 4, j'ai écrit la majeure partie du code.</p>
+                        <p><strong>Technologies utilisées :</strong> C, Code::Blocks</p>
+                        <p><strong>Date :</strong> juin 2025</p>
                     </div>
                     <div class="modal-footer">
                         <a href="https://github.com/KelyanDimitri-ops/Jeux-de-mots" target="_blank" class="btn btn-dark">
@@ -391,114 +329,57 @@
             </div>
         </div>
 
-        <!-- ====== SECTION FORMATION ====== -->
-        <section id="formation" class="section-grise py-5">
-            <div class="container">
-                <h2 class="text-center mb-5">Formation</h2>
-                
-                <div class="row">
-                    
-                    <!-- Bachelor 2  -->
-                    <div class="col-lg-4 mb-4">
-                        <div class="card h-100">
-                            <div class="card-body">
-                                <h5 class="card-title text-primary">Bachelor 2 Informatique -  Developpement Web, IA,
-Cyber-Sécurité et Gestions Réseaux</h5>
-                                <p class="text-muted">
-                                    <i class="bi bi-calendar"></i> Sept. 2025 - en cours
-                                </p>
-                                <p class="text-muted">
-                                    <i class="bi bi-geo-alt"></i> Ecole Centrale d'Electronique, Paris
-                                </p>
-                                <p class="card-text">
-                                    Développement d'Applications Nouvelles Technologies. 
-                                    Algorithmique, POO, Systèmes Réseaux, Bases de données, Web, IA.
-                                </p>
-                                <p class="fst-italic">Alternance prévue en L3.</p>
-                            </div>
-                        </div>
+        <!-- Modal Projet 1 : Gestion des congés -->
+        <div class="modal fade" id="modal-projet1" tabindex="-1">
+            <div class="modal-dialog modal-lg">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title"><i class="bi bi-people-fill text-primary"></i> Gestion des congés</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
                     </div>
-                    
-                    <!-- Bachelor 1 -->
-                    <div class="col-lg-4 mb-4">
-                        <div class="card h-100">
-                            <div class="card-body">
-                                <h5 class="card-title text-primary">Bachelor 1 - , Développement Web, IA,
-Cybersécurité et Gestions Réseaux</h5>
-                                <p class="text-muted">
-                                    <i class="bi bi-calendar"></i> Mars. 2025 - Juillet 2025
-                                </p>
-                                <p class="text-muted">
-                                    <i class="bi bi-geo-alt"></i> Ecole Centrale d'Electronique, Paris
-                                </p>
-                                <p class="card-text">
-                                    Science des données, mathématiques, programmation en C.
-                                </p>
-                            </div>
-                        </div>
+                    <div class="modal-body">
+                        <p><strong>Description :</strong></p>
+                        <p>Application Java de gestion des congés : ajout d'employés, puis validation ou refus des demandes par le manager.</p>
+
+                        <p><strong>Mon rôle :</strong> projet de groupe, je me suis surtout occupé de la base de données.</p>
+                        <p><strong>Technologies utilisées :</strong> Java, JavaFX, Maven, MySQL</p>
+                        <p><strong>Date :</strong> 2025</p>
                     </div>
-                    
-                    <!-- Ingé -->
-                    <div class="col-lg-4 mb-4">
-                        <div class="card h-100">
-                            <div class="card-body">
-                                <h5 class="card-title text-primary">Cycle d'ingenieurie 1 & 2</h5>
-                                <p class="text-muted">
-                                    <i class="bi bi-calendar"></i> Sept. 2024 - Mars 2024
-                                </p>
-                                <p class="text-muted">
-                                    <i class="bi bi-geo-alt"></i> Institut Universitaire Siantou, Yaoundé, Cameroun
-                                </p>
-                                <p class="card-text">
-                                    Formation d'ingénieurie centrée sur les mathématiques, les sciences physique, la chimie et l'algorithmique
-                                </p>
-                            </div>
-                        </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fermer</button>
                     </div>
                 </div>
             </div>
-        </section>
+        </div>
 
-        <!-- ====== SECTION EXPÉRIENCE ====== -->
-        <section id="experience" class="py-5">
-            <div class="container">
-                <h2 class="text-center mb-5">Expériences professionnelles</h2>
-                
-                <div class="row">
-                    
+                                        <p class="text-muted">
+                                    <i class="bi bi-calendar"></i> Mars 2024 - Janvier 2025
+                                </p>
+                                <p class="text-muted">
+                                    <i class="bi bi-building"></i> Rey's Répétitions
+                                </p>
+                                <p class="card-text">
+                                    Soutien scolaire en mathématiques et en physique pour des élèves de lycée.
+                                    Communication, pédagogie et adaptation aux besoins de chaque élève.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
                     <!-- Vendeur en rayon -->
-                    <div class="col-md-6 mb-4">
+                    <div class="col-lg-4 mb-4">
                         <div class="card h-100">
                             <div class="card-body">
                                 <h5 class="card-title text-primary">Vendeur en rayon</h5>
                                 <p class="text-muted">
-                                    <i class="bi bi-calendar"></i> Juin 2023- Fevrier 2024
+                                    <i class="bi bi-calendar"></i> Juin 2023 - Février 2024
                                 </p>
                                 <p class="text-muted">
                                     <i class="bi bi-building"></i> Rufilona Shopping
                                 </p>
                                 <p class="card-text">
-                                    Gestion des stocks, réassort, mise en rayon, accueil client, caisse. 
-                                    Développement des compétences en service client, gestion du temps et travail en équipe.
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <!-- Repetiteur -->
-                    <div class="col-md-6 mb-4">
-                        <div class="card h-100">
-                            <div class="card-body">
-                                <h5 class="card-title text-primary">Professeur de Soutien</h5>
-                                <p class="text-muted">
-                                    <i class="bi bi-calendar"></i> Mars 2024 - Janvier 2025
-                                </p>
-                                <p class="text-muted">
-                                    <i class="bi bi-building"></i> Rey's Repetitions
-                                </p>
-                                <p class="card-text">
-                                    Soutien scolaire en mathématiques et physique pour des élèves de lycée.
-                                    Amélioration des compétences en communication, pédagogie et adaptation aux besoins individuels des élèves.
+                                    Gestion des stocks, réassort, mise en rayon, accueil client, caisse.
+                                    Service client, gestion du temps et travail en équipe.
                                 </p>
                             </div>
                         </div>
@@ -585,7 +466,7 @@ Cybersécurité et Gestions Réseaux</h5>
                 
                 <!-- Copyright -->
                 <div class="col-md-4 text-center text-md-start mb-3 mb-md-0">
-                    <p class="mb-0">&copy; 2025 Kelyan Bernard Dimitri Cheuffa Tanke</p>
+                    <p class="mb-0">&copy; 2026 Kelyan Bernard Dimitri Cheuffa Tanke</p>
                     <small>Tous droits réservés.</small>
                 </div>
                 
@@ -601,13 +482,13 @@ Cybersécurité et Gestions Réseaux</h5>
                 
                 <!-- Réseaux sociaux -->
                 <div class="col-md-4 text-center text-md-end">
-                    <a href="https://github.com/KelyanDimitri-ops" target="_blank" class="text-white me-3">
+                    <a href="https://github.com/KelyanDimitri-ops" target="_blank" aria-label="GitHub" class="text-white me-3">
                         <i class="bi bi-github fs-5"></i>
                     </a>
-                    <a href="https://www.linkedin.com/in/kelyan-bernard-dimitri-cheuffa-tanke-29203b366/" target="_blank" class="text-white me-3">
+                    <a href="https://www.linkedin.com/in/kelyan-bernard-dimitri-cheuffa-tanke-29203b366/" target="_blank" aria-label="LinkedIn" class="text-white me-3">
                         <i class="bi bi-linkedin fs-5"></i>
                     </a>
-                    <a href="mailto:kelyandimitritanke@gmail.com" class="text-white">
+                    <a href="mailto:kelyandimitritanke@gmail.com" aria-label="Email" class="text-white">
                         <i class="bi bi-envelope fs-5"></i>
                     </a>
                 </div>
