@@ -1,0 +1,159 @@
+/* 1. COULEURS : reprises de la console de mon jeu de mots mêlés */
+
+/* Mode clair */
+:root {
+    --fond: #ffffff;
+    --texte: #121c47;
+    --ciel: #bfe6f5;
+    --rose: #f8cfe0;
+    --accent: #1c3fa8;       /* mots trouvés, liens, boutons */
+    --sur-accent: #ffffff;   /* texte posé sur l'accent */
+    --selection: #6fd39a;
+    --bande: #1c3fa8;        /* contact et pied de page */
+}
+
+/* Mode sombre : mêmes noms, autres couleurs */
+[data-bs-theme="dark"] {
+    --fond: #0f1636;
+    --texte: #eef3ff;
+    --ciel: #1d4a68;
+    --rose: #643253;
+    --accent: #ffd9e8;
+    --sur-accent: #121c47;
+    --selection: #2c8a57;
+    --bande: #1c3fa8;
+}
+
+/* 2. BASE */
+html { scroll-behavior: smooth; }
+
+body {
+    background: var(--fond);
+    color: var(--texte);
+    font-family: "Times New Roman", Times, serif;
+    font-size: 1.25rem;
+    line-height: 1.5;
+}
+
+h1, h2, h3, h5 { font-weight: 700; line-height: 1.15; }
+h2 { font-size: 2.25rem; margin-bottom: 2.5rem; }
+a { color: var(--accent); }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+
+section { padding: 5rem 0; }
+
+.btn { font-size: 1.125rem; }
+
+.btn-primary, .btn-dark {
+    --bs-btn-color: var(--sur-accent);
+    --bs-btn-hover-color: var(--fond);
+    --bs-btn-active-color: var(--fond);
+    --bs-btn-bg: var(--accent);
+    --bs-btn-border-color: var(--accent);
+    --bs-btn-hover-bg: var(--texte);
+    --bs-btn-hover-border-color: var(--texte);
+    --bs-btn-active-bg: var(--texte);
+}
+
+.btn-outline-primary {
+    --bs-btn-color: var(--accent);
+    --bs-btn-border-color: var(--accent);
+    --bs-btn-hover-color: var(--sur-accent);
+    --bs-btn-hover-bg: var(--accent);
+    --bs-btn-hover-border-color: var(--accent);
+    --bs-btn-active-bg: var(--texte);
+}
+
+/* 3. MENU */
+.navbar { background: var(--fond); }
+.navbar-brand { font-weight: 700; color: var(--texte); }
+#btn-theme { border: 0; background: transparent; color: var(--texte); padding: 0.5rem 0.75rem; }
+.nav-link { color: var(--texte); }
+.navbar-brand { font-size: 1.4rem; }
+.nav-link:hover { color: var(--accent); text-decoration: underline; }
+
+/* 4. ACCUEIL : la grille */
+#accueil { padding-top: 0; padding-bottom: 0; }
+
+.grille {
+    display: grid;
+    grid-template-columns: repeat(var(--colonnes), 1fr);
+    user-select: none;
+    cursor: pointer;
+}
+
+.case {
+    display: grid;
+    place-items: center;
+    aspect-ratio: 1;
+    background: var(--ciel);
+    font-size: calc(66vw / var(--colonnes));
+    line-height: 1;
+}
+
+.case.rose { background: var(--rose); }
+.case.trouvee { background: var(--accent); color: var(--sur-accent); font-weight: 700; transition: background 0.3s, color 0.3s; }
+.case.selection { background: var(--selection); color: var(--texte); }
+.case.curseur { box-shadow: inset 0 0 0 4px var(--texte); }
+
+.presentation { padding-top: 3rem; }
+.photo-profil { width: 7rem; height: 7rem; clip-path: circle(47%); margin-bottom: 1.25rem; }
+.presentation h1 { font-size: 2.25rem; }
+.recherche { font-size: 1.5rem; max-width: 40ch; }
+
+.mots { display: flex; flex-wrap: wrap; gap: 0.5rem; padding: 0; list-style: none; }
+
+.mots button {
+    border: 0;
+    padding: 0.5rem 0.9rem;
+    background: var(--ciel);
+    color: var(--texte);
+}
+
+.mots button:hover { background: var(--rose); }
+.mots button.trouve { background: var(--accent); color: var(--sur-accent); }
+.mot-info { min-height: 3.5rem; font-weight: 600; }
+
+/* 5. CARTES : sans cadre ni ombre */
+.card { border: 0; background: transparent; color: inherit; }
+.card-body { padding: 0; }
+.card-title { font-size: 1.4rem; margin-bottom: 0.75rem; }
+.card .text-muted { color: var(--texte) !important; margin-bottom: 0.25rem; }
+.card .card-text { margin-top: 0.75rem; max-width: 60ch; }
+
+#experience { padding-top: 0; }
+
+/* 6. PROJETS : un damier de 2 sur 2 */
+#projets .row { margin: 0; }
+#projets .row > div { padding: 0; margin: 0 !important; background: var(--ciel); }
+#projets .row > div:nth-child(2), #projets .row > div:nth-child(3) { background: var(--rose); }
+
+.projet-card { padding: 2.5rem; cursor: pointer; }
+.projet-card .card-title { font-size: 1.75rem; }
+.projet-card .badge { background: var(--fond) !important; color: var(--texte); font-size: 1rem; font-weight: 400; border-radius: 0; }
+.projet-card .btn { align-self: flex-start; margin-top: 1.5rem; }
+
+@media (max-width: 767px) {
+    #projets .row > div:nth-child(3) { background: var(--ciel); }
+    #projets .row > div:nth-child(4) { background: var(--rose); }
+    .projet-card { padding: 1.75rem 1.25rem; }
+    section { padding: 3.5rem 0; }
+}
+
+.modal-content { border: 0; border-radius: 0; background: var(--fond); color: var(--texte); }
+
+/* 7. CONTACT ET PIED DE PAGE */
+#contact, footer { background: var(--bande); color: #ffffff; }
+#contact a:not(.btn), footer a { color: #ffffff; }
+footer a { text-decoration: none; }
+.contact-item { display: flex; gap: 0.75rem; margin-bottom: 0.75rem; font-size: 1.25rem; }
+.form-control, .form-control:focus { background: #ffffff; color: #121c47; border: 0; border-radius: 0; padding: 0.75rem; font-size: 1.125rem; }
+.form-control::placeholder { color: #55608a; }
+#contact .btn { background: #ffffff; border-color: #ffffff; color: #1c3fa8; }
+#contact .btn:hover { background: #bfe6f5; border-color: #bfe6f5; }
+#contact :focus-visible, footer :focus-visible { outline-color: #ffffff; }
+
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .case.trouvee { transition: none; }
+}
